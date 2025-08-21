@@ -1,0 +1,57 @@
+body {
+    color:violet;
+    background:black;
+    margin:3px;
+    font-family: "Playwrite AU QLD", cursive;
+    margin-bottom: 100px;
+}
+
+header{
+    border-bottom: solid 2px mediumorchid;
+    padding: 25px;
+    font-size: 35px;
+    color:mediumorchid;
+
+}
+
+.chamada {
+    background: #cf2ab957;
+    padding-bottom:80px ;
+    padding-top: 80px;
+    display: flex;
+    justify-content:center ;
+}
+.chamada-texto {
+    margin-right: 10%;
+}
+h1 {
+    font-size: 30px;
+}
+
+p {
+font-size: 20px;
+}
+
+
+
+.categoria-videos {
+    display:flex ;
+    overflow-x:auto;
+    gap:15px ;
+}
+
+.categoria {
+    padding-left:  20px; 
+    padding-right: 20px;
+    margin-top: 50px;
+}
+
+.categoria-videos img {
+opacity: 0.5;
+height: 200px;
+}
+.categoria-videos img:hover {
+opacity: 1.0;
+border: 3px solid rebeccapurple;
+
+}
